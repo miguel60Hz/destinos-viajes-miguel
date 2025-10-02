@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Actividad Bootstrap Grid</title>
+    <link href="/Estilos/css/bootstrap.css" rel="stylesheet">
+</head>
+<body>
+ <style> 
+ .medellin {
+    border-radius: 30px;
+    height: 200px;
+    border: 50px;
+    left: 100px;
+ }
+ .textomedellin {
+    text-align: center;
+    text-decoration: dashed;
+    font-family: 'Times New Roman', Times, serif;
+    text-anchor: middle;
+ }
+ .pasto{
+
+    border-radius: 30px;
+    height: 260px;
+    border: 50px;
+    left: auto;
+ }
+ .textopasto{
+    text-align: center;
+    text-decoration: dashed;
+    font-family: 'Times New Roman', Times, serif;
+    text-anchor: middle;
+ }
+ </style>
+    <div class="container my-4">
+
+        <section class="row mb-4">
+            <div class="col-12 p-3 bg-primary text-white rounded">
+                <h1 class="text-center">Destinos de Viajes</h1>
+            </div>
+        </section>
+
+        <section class="row g-3 mb-4">
+            
+            <div class="col-12 col-md-4">
+                <div class="p-3 bg-warning text-dark rounded h-100 text-center">
+                    <h4 class="text-center">MEDELLIN</h4>
+                    <img class="medellin" src="/Estilos/image/photo-1512250431446-d0b4b57b27ec.jpeg" alt="MEDELLIN">
+                    <div>
+                    <p class="textomedellin fw-bold">Medellín, la "Ciudad de la Eterna Primavera", es un destino colombiano imperdible. Es un moderno valle de montaña conocido por su clima perfecto y su gran transformación social. Como turista, disfrutarás del arte con volumen de Botero, los recorridos en Metrocable con vistas panorámicas, y la vibrante cultura urbana de la Comuna 13.</p>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="col-12 col-md-4">
+                <div class="p-3 bg-success text-white rounded h-100">
+                    <h4 class="text-center">pasto</h4>
+                    <img class="pasto mx-auto d-block" src="/Estilos/image/pasto 1"  alt="">
+                    <p class="textopasto fw-bold">Pasto, conocida como la "Ciudad Sorpresa" de Colombia, es un destino cultural y natural único, enclavado en el corazón de los Andes al pie del imponente Volcán Galeras. Atrae a visitantes por su riqueza artesanal, especialmente el arte ancestral del Barniz de Pasto, y por ser la sede del famoso Carnaval de Negros y Blancos, declarado Patrimonio de la Humanidad. Además, su entorno natural ofrece joyas imperdibles como la impresionante Laguna de la Cocha y la cercanía al majestuoso Santuario de Las Lajas en Ipiales, ofreciendo una experiencia de montaña con una profunda tradición religiosa y cultural.</p>
+                </div>
+            </div>
+            
+            <div class="col-12 col-md-4">
+                <div class="p-3 rounded h-100" style="background-color: #9933cc; color: white;">
+                    <h4 class="text-center">cali</h4>
+                    <img class="pasto row contevid" src="/Estilos/image/cali" alt="">
+                    <p class="textopasto row contevid">Cali, conocida como la "Sucursal del Cielo", es la Capital Mundial de la Salsa de Colombia. Ubicada en el Valle del Cauca, irradia una energía tropical y festiva que se vive en cada escuela de baile y salsoteca. Sus principales atractivos son el Barrio San Antonio, el Bulevar del Río y los majestuosos Farallones de Cali que vigilan la ciudad.</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="row g-3 mb-4">
+            
+            <div class="col-md-8">
+                <div class="p-3 bg-light rounded h-100">
+                    <h4>Cultura y Tradición (8/12)</h4>
+                    <p class="textomedellin">El panorama cultural colombiano se define por el contraste y la riqueza de sus regiones: Cali, la Capital Mundial de la Salsa, irradia una efervescencia tropical cuya esencia cultural está anclada en su estilo de baile único y vibrante, culminando en la gran celebración de la Feria de Cali. En contraste, Medellín encarna la cultura Paisa, caracterizada por su espíritu de innovación y pujanza, cuya máxima tradición es la Feria de las Flores, donde el Desfile de Silleteros transforma el arte campesino en una majestuosa exhibición floral. Finalmente, Pasto, en el sur andino, mantiene una profunda herencia ancestral y fervor por sus costumbres, teniendo como su máxima expresión el Carnaval de Negros y Blancos—una joya cultural y Patrimonio de la Humanidad—que fusiona arte, juego y artesanía regional.</p>
+                </div>
+            </div>
+            
+            <div class="col-md-4">
+                <div class="p-3 bg-info text-dark rounded h-100">
+                    <h4>Rutas Modernas (4/12)</h4>
+                    <p class="textopasto">La manera más rápida y moderna para visitar las tres ciudades es volando, pues tanto Medellín como Cali tienen aeropuertos grandes con muchos vuelos, siendo los puntos de partida ideales. Para moverte entre estas dos ciudades principales, lo mejor es un vuelo directo que toma menos de una hora. Luego, para llegar a Pasto, la forma más fácil es tomar un vuelo rápido, también directo, desde Cali al aeropuerto de Pasto (PSO), que dura menos de 60 minutos. Si buscas una opción terrestre para disfrutar el paisaje, la Vía Panamericana (Ruta 25) conecta las tres ciudades, siendo el tramo entre Cali y Pasto la ruta más larga y de montaña, aunque con tramos renovados para un viaje más cómodo en bus.</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="row">
+            <div class="col-12 p-3 bg-secondary text-white text-center rounded">
+                <p class="mb-0">© 2025 Miguel Martinez</p>
+            </div>
+        </section>
+
+    </div>
+
+    <script src="/Estilos/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
